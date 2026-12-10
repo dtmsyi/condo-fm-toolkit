@@ -1,0 +1,16 @@
+asset_id,system,asset_type,location,qty,install_year,warranty_months,pm_contract,source,confidence
+VRF-OU-1..3,HVAC,vrf-outdoor-unit,Roof,3,2018,60,hvac,O&M manual vol 2 equipment schedule,high
+VRF-BC-1..6,HVAC,vrf-branch-controller,Ceiling plenum floors 2-7,6,2018,60,hvac,Mechanical drawings M-401; field verified,medium
+FCU-2A..7B,HVAC,fan-coil,Units 2A-7B (2 each),24,2018,60,hvac,O&M manual vol 2,high
+ERV-1,HVAC,erv,Roof,1,2018,24,hvac,O&M manual vol 2,high
+EF-G1..2,HVAC,garage-exhaust-fan,Parking P1-P2,2,2018,12,hvac,Drawings M-101,medium
+EF-R1..4,HVAC,roof-exhaust-fan,Roof,4,2018,12,hvac,Drawings M-501,medium
+WH-1..2,Plumbing,water-heater,Mechanical room P1,2,2018,72,plumbing,O&M manual vol 3,high
+RP-1..2,Plumbing,recirc-pump,Mechanical room P1,2,2018,12,plumbing,O&M manual vol 3,high
+BP-1,Plumbing,booster-pump,Mechanical room P1,1,2018,12,plumbing,O&M manual vol 3,high
+BFA-1..4,Plumbing,backflow-assembly,Mechanical room P1 / irrigation / fire service,4,2018,12,backflow,City test notices,high
+SP-1..2,Plumbing,sump-pump,Parking P2,2,2018,12,none,Field verified,medium
+FS-R1,Fire,sprinkler-riser,Parking P1,1,2018,12,fire,Fire inspection report,high
+FA-P1,Fire,fire-alarm-panel,Lobby,1,2018,12,fire,Fire inspection report,high
+EL-1,Vertical,elevator,Core,1,2018,12,elevator,Annual certificate,high
+FE-1..22,Life safety,fire-extinguisher,Corridors and garage,22,2018,0,extinguishers,Life-safety plan LS-101,high

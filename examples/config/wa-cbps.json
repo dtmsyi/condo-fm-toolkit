@@ -1,0 +1,12 @@
+{
+  "jurisdiction": "Washington State Clean Buildings Performance Standard (example configuration)",
+  "verify_note": "Example only. Confirm thresholds and exclusions against the current statute and rule before relying on a result.",
+  "rule": "Multifamily residential buildings with more than the threshold of gross floor area are covered (Tier 2). Parking area is excluded from gross floor area.",
+  "threshold_sqft": 20000,
+  "covered_if": "greater_than",
+  "exclude_uses": ["parking"],
+  "references": [
+    "RCW 19.27A.200 (definitions, including gross floor area)",
+    "RCW 19.27A.210 (Tier 2 covered buildings)"
+  ]
+}

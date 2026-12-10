@@ -1,0 +1,17 @@
+{
+  "description": "Draft-only guard: blocks tools that would send, post, reply, forward, share or invite on the user's behalf.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "mcp__.*|Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"${CLAUDE_PLUGIN_ROOT}\"/hooks/never-send.sh",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

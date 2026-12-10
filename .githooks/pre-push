@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+# Copyright 2026 David Ta
+# SPDX-License-Identifier: Apache-2.0
+# Local pre-push gate: full-history redaction scan WITH the private denylist,
+# plus the banned-topic scan. The denylist path is read from local git config
+# (never committed):  git config condo-fm.denylist /path/to/redaction-denylist.txt
+set -euo pipefail
+root="$(git rev-parse --show-toplevel)"
+deny="${CONDO_FM_DENYLIST:-$(git config --get condo-fm.denylist || true)}"
+if [[ -z "$deny" ]]; then
+  echo "pre-push: no private denylist configured (git config condo-fm.denylist <path>); refusing to push." >&2
+  exit 1
+fi
+python3 "$root/scripts/redact_scan.py" --repo "$root" --all-history --require-denylist --denylist "$deny"
+python3 "$root/scripts/banned_topic_scan.py" --repo "$root" --all-history --require-rules

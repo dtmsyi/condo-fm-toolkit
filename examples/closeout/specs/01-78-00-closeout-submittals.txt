@@ -1,0 +1,10 @@
+SECTION 01 78 00 - CLOSEOUT SUBMITTALS
+1.1 SUMMARY
+A. Submit operation and maintenance manuals per Section 01 78 23.
+B. Submit record drawings per Section 01 78 39.
+C. Submit warranties per Section 01 78 36 and the individual specification sections.
+D. Submit the testing, adjusting and balancing report per Section 23 05 93.
+E. Submit the commissioning report per Section 01 91 13.
+1.2 SCHEDULE
+A. Final closeout submittals due [INSERT NUMBER] days after substantial completion.
+END OF SECTION

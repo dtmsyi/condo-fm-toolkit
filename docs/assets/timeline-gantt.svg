@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 280" font-family="Helvetica, Arial, sans-serif" font-size="12">
+  <!-- Copyright 2026 David Ta. SPDX-License-Identifier: Apache-2.0 -->
+  <title>Illustrative vendor-transition timeline on fictional data (Brennart Place)</title>
+  <rect width="760" height="280" fill="#fff"/>
+  <text x="20" y="22" font-weight="bold" font-size="13">Brennart Place (fictional): PM contract renewal, months 1–6</text>
+  <g fill="#5b6475" text-anchor="middle">
+    <text x="275" y="48">M1</text><text x="355" y="48">M2</text><text x="435" y="48">M3</text>
+    <text x="515" y="48">M4</text><text x="595" y="48">M5</text><text x="675" y="48">M6</text>
+  </g>
+  <g stroke="#d9dee7">
+    <line x1="235" y1="55" x2="235" y2="265"/><line x1="315" y1="55" x2="315" y2="265"/>
+    <line x1="395" y1="55" x2="395" y2="265"/><line x1="475" y1="55" x2="475" y2="265"/>
+    <line x1="555" y1="55" x2="555" y2="265"/><line x1="635" y1="55" x2="635" y2="265"/>
+    <line x1="715" y1="55" x2="715" y2="265"/>
+  </g>
+  <g fill="#1d2330">
+    <text x="20" y="76">Asset register + task library</text>
+    <text x="20" y="104">Request for proposals</text>
+    <text x="20" y="132">Qualification gate</text>
+    <text x="20" y="160">Scope leveling + hours test</text>
+    <text x="20" y="188">Neutral board matrix</text>
+    <text x="20" y="216">Board decision</text>
+    <text x="20" y="244">Handoff + first PM visit</text>
+  </g>
+  <g fill="#2f6f5e">
+    <rect x="235" y="64" width="110" height="16" rx="3"/>
+    <rect x="315" y="92" width="120" height="16" rx="3"/>
+    <rect x="395" y="120" width="70" height="16" rx="3"/>
+    <rect x="415" y="148" width="100" height="16" rx="3"/>
+    <rect x="495" y="176" width="60" height="16" rx="3"/>
+    <rect x="635" y="232" width="80" height="16" rx="3"/>
+  </g>
+  <polygon points="575,216 583,208 591,216 583,224" fill="#b45309"/>
+  <text x="598" y="220" fill="#b45309">board meeting</text>
+</svg>

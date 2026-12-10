@@ -1,0 +1,11 @@
+SECTION 23 81 29 - VARIABLE REFRIGERANT FLOW HVAC SYSTEMS
+1.1 SUMMARY
+A. Outdoor units, branch controllers and indoor fan coils.
+1.2 PERFORMANCE
+A. Airflow tolerance: plus or minus 5 percent of design.
+B. Refrigerant piping per ASHRAE 15-2019.
+1.3 WARRANTY
+A. Manufacturer extended warranty: compressor TBD years; parts 5 years.
+1.4 BASIS OF DESIGN
+A. Manufacturer: XX, or approved equal.
+END OF SECTION

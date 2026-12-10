@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="David Ta">
+<title>Home — condo-fm-toolkit</title>
+<link rel="stylesheet" href="assets/style.css"></head>
+<body class="web">
+<header><a class="brand" href="index.html">condo-fm-toolkit</a><nav><a href="index.html">Home</a> · <a href="plugin-tour.html">Plugin tour</a> · <a href="spec-vs-fork.html">Spec vs fork</a></nav></header>
+<main>
+<h1 id="condo-fm-toolkit">condo-fm-toolkit</h1>
+<p>A Claude Code plugin for the facilities manager of a small
+condominium association, plus four case studies of the work behind
+it.</p>
+<p><strong>Role:</strong> Facilities Manager, boutique luxury
+condominium, Pacific Northwest.</p>
+<p>The plugin adapts Anthropic's open-source <strong>Operations</strong>
+plugin (Apache-2.0) to building operations: morning triage, bid
+leveling, compliance calendars, board updates, closeout audits and more.
+It keeps the upstream structure so the two can be compared side by side,
+and it <strong>never sends anything</strong>: every skill drafts, and a
+hook enforces it. All example data is set in a fictional building,
+Brennart Place.</p>
+<h2 id="how-the-pieces-fit">How the pieces fit</h2>
+<figure><img src="assets/triage-architecture.svg" alt="Morning triage: sources flow into an open-loops ledger with a watermark; drafts go to a human who sends."><figcaption>Morning triage: a ledger and a confirmation-only watermark, with sending left to a person.</figcaption></figure>
+
+<figure><img src="assets/bid-leveling-flow.svg" alt="Bid leveling: asset register and task library give required hours; bids pass a qualification gate, scope leveling and an hours test, then a neutral board matrix."><figcaption>Vendor review: qualify, level, test the hours, then show the board a neutral matrix.</figcaption></figure>
+
+<figure><img src="assets/timeline-gantt.svg" alt="Illustrative timeline of a vendor transition on fictional data, in months 1 to 6."><figcaption>Illustrative timeline on fictional data (Brennart Place).</figcaption></figure>
+
+<h2 id="case-studies">Case studies</h2>
+<ul><li><a href="case-studies/A-comfort-investigation.html">A. A comfort complaint that kept coming back</a> · <a href="pdf/A-comfort-investigation.pdf">PDF</a></li>
+<li><a href="case-studies/B-vendor-selection.html">B. Choosing a maintenance vendor the board could trust</a> · <a href="pdf/B-vendor-selection.pdf">PDF</a></li>
+<li><a href="case-studies/C-closeout-and-compliance.html">C. Auditing what the building was handed</a> · <a href="pdf/C-closeout-and-compliance.pdf">PDF</a></li>
+<li><a href="case-studies/D-ai-ops-with-human-control.html">D. AI-assisted operations with a human in control</a> · <a href="pdf/D-ai-ops-with-human-control.pdf">PDF</a></li></ul>
+<h2 id="more">More</h2>
+<ul>
+<li><a href="plugin-tour.html">Plugin tour</a>: every skill, what it
+does, how to call it</li>
+<li><a href="spec-vs-fork.html">Spec vs fork</a>: section skeletons next
+to the upstream plugin</li>
+</ul>
+
+</main>
+<footer>Facilities Manager, boutique luxury condominium, Pacific Northwest · Apache-2.0 · Example data is fictional.</footer>
+</body></html>

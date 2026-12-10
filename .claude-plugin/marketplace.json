@@ -1,0 +1,17 @@
+{
+  "name": "condo-fm-toolkit",
+  "owner": {
+    "name": "David Ta"
+  },
+  "metadata": {
+    "description": "Draft-only Claude Code plugin for facilities managers at small condominium associations."
+  },
+  "plugins": [
+    {
+      "name": "condo-fm-toolkit",
+      "source": "./",
+      "description": "Facilities-manager toolkit for small condominium associations. Draft-only.",
+      "version": "0.1.0"
+    }
+  ]
+}

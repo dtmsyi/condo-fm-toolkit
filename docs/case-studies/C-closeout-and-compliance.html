@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="David Ta">
+<title>C. Auditing what the building was handed — condo-fm-toolkit</title>
+<link rel="stylesheet" href="../assets/style.css"></head>
+<body class="web">
+<header><a class="brand" href="../index.html">condo-fm-toolkit</a><nav><a href="../index.html">Home</a> · <a href="../plugin-tour.html">Plugin tour</a> · <a href="../spec-vs-fork.html">Spec vs fork</a></nav></header>
+<main>
+<h1 id="c-auditing-what-the-building-was-handed">C. Auditing what the
+building was handed</h1>
+<p><strong>Role:</strong> Facilities Manager, boutique luxury
+condominium, Pacific Northwest<br />
+<strong>Plugin skills:</strong> <a
+href="../plugin-tour.html#closeout-audit">closeout-audit</a>, <a
+href="../plugin-tour.html#compliance-tracking">compliance-tracking</a></p>
+<h2 id="problem">Problem</h2>
+<p>Like many small associations, this one inherited its construction
+closeout package — drawings, operation and maintenance manuals,
+warranties — without anyone checking it against what the specifications
+required. Questions kept coming up that the package should have
+answered: is this still under warranty, what was the design airflow, who
+certified this. Separately, recurring obligations such as tests and
+certifications lived in different places with no single owner.</p>
+<h2 id="approach">Approach</h2>
+<ul>
+<li><strong>Built an expected-documents list from the specs.</strong>
+Commissioning, balancing, O&amp;M manuals, warranties, record drawings,
+training records.</li>
+<li><strong>Indexed the package by content.</strong> Hundreds of
+drawings and thousands of manual pages went into a full-text index (OCR
+for scans), so the package could be searched without opening files one
+at a time.</li>
+<li><strong>Read content, not file names.</strong> Several files were
+not what their names said. Each document got a register row: where it
+was, whether its content was verified, and when.</li>
+<li><strong>Scanned the specs themselves.</strong> A rule-based scan for
+placeholders, references to missing sections, conflicting values and
+outdated standards found several times more defects than a manual read
+had.</li>
+<li><strong>Put every obligation on one calendar.</strong> Tests,
+inspections and certifications got a due date, an owner and an evidence
+location. Warranty clocks ran from substantial completion. A floor-area
+takeoff, done the way the energy law defines area, screened whether a
+building-performance standard applied.</li>
+</ul>
+<h2 id="outcome">Outcome</h2>
+<p>The association learned which core records were missing and which
+warranties were still running. Quiet obligations stopped depending on
+someone remembering. The methods became the <code>closeout-audit</code>
+and <code>compliance-tracking</code> skills and three scripts.</p>
+<h2 id="who-did-what">Who did what</h2>
+<table>
+<thead>
+<tr>
+<th>Who</th>
+<th>Contribution</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Me</td>
+<td>Expected-documents list, document register, spec review, compliance
+calendar, floor-area takeoff</td>
+</tr>
+<tr>
+<td>Design and construction team</td>
+<td>Produced the original package</td>
+</tr>
+<tr>
+<td>AI assistant</td>
+<td>Helped build the index and scan scripts and draft the register; I
+checked findings against the documents</td>
+</tr>
+</tbody>
+</table>
+<h2 id="what-id-do-differently">What I'd do differently</h2>
+<p>Start with the warranty clocks. They are the only part of a closeout
+audit with a deadline that cannot be moved.</p>
+
+</main>
+<footer>Facilities Manager, boutique luxury condominium, Pacific Northwest · Apache-2.0 · Example data is fictional.</footer>
+</body></html>

@@ -1,0 +1,16 @@
+{
+  "name": "condo-fm-toolkit",
+  "version": "0.1.0",
+  "description": "Facilities-manager toolkit for small condominium associations: morning triage, bid leveling, compliance calendars, board updates, closeout audits and more. An adaptation of the open-source Operations plugin for building operations. Draft-only: it never sends anything.",
+  "author": {
+    "name": "David Ta"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "facilities",
+    "condominium",
+    "property-management",
+    "operations",
+    "draft-only"
+  ]
+}

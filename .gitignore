@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+*.sqlite
+*.db
+build/
+# Private files never live here; this is a belt-and-braces guard.
+*denylist*
+*claim-ledger*

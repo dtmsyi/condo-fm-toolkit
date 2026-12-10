@@ -1,0 +1,15 @@
+asset_type,task,minutes_per_unit,times_per_year
+vrf-outdoor-unit,Inspect coils/fans/refrigerant circuit; record operating data,120,4
+vrf-outdoor-unit,Coil cleaning,90,1
+vrf-branch-controller,Inspect valves/strainers; check fault history,60,2
+fan-coil,Filter change incl. unit entry,35,4
+fan-coil,Coil and condensate pan cleaning; drain test,90,1
+erv,Filter change and belt/bearing check,90,4
+erv,Full seasonal service,240,1
+garage-exhaust-fan,Inspect motor/belt; test controls,60,2
+roof-exhaust-fan,Inspect motor/belt,45,2
+water-heater,Inspect burner/venting; flush,90,1
+water-heater,Check relief valve and temperature setpoint,20,4
+recirc-pump,Inspect seals/bearings; verify flow,20,2
+booster-pump,Inspect; verify pressure setpoints,45,2
+sump-pump,Float test and pit clean-out,30,2

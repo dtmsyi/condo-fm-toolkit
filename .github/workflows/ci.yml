@@ -1,0 +1,42 @@
+# Copyright 2026 David Ta
+# SPDX-License-Identifier: Apache-2.0
+name: ci
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+          pip install -r requirements-dev.txt
+      - name: Unit tests
+        run: pytest
+      - name: Redaction scan (generic layer, full history)
+        run: python3 scripts/redact_scan.py --all-history
+      - name: Banned-topic scan (full history, private term list from a secret)
+        env:
+          BANNED_TOPICS: ${{ secrets.BANNED_TOPICS }}
+        run: |
+          if [ -n "$BANNED_TOPICS" ]; then
+            printf '%s\n' "$BANNED_TOPICS" > "$RUNNER_TEMP/terms.txt"
+            python3 scripts/banned_topic_scan.py --all-history --rules "$RUNNER_TEMP/terms.txt"
+          else
+            python3 scripts/banned_topic_scan.py --all-history
+          fi
+      - name: License headers and spec conformance
+        run: python3 scripts/conformance_check.py
+      - name: Secret scan
+        uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

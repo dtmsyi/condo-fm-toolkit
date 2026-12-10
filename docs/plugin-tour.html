@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="David Ta">
+<title>Plugin tour — condo-fm-toolkit</title>
+<link rel="stylesheet" href="assets/style.css"></head>
+<body class="web">
+<header><a class="brand" href="index.html">condo-fm-toolkit</a><nav><a href="index.html">Home</a> · <a href="plugin-tour.html">Plugin tour</a> · <a href="spec-vs-fork.html">Spec vs fork</a></nav></header>
+<main>
+<h1 id="plugin-tour">Plugin tour</h1>
+<p>Twelve skills. Seven adapt skills from the upstream Operations
+plugin; five are new. Command skills run as <code>/name</code>; the
+knowledge skill triggers on phrases. Every skill drafts and never sends.
+Try them on the fictional building in <code>examples/</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Skill</th>
+<th>Type</th>
+<th>What it does</th>
+<th>Adapted from</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="plugin-tour.html#after-action">after-action</a></td>
+<td>knowledge (auto-triggers)</td>
+<td>Run an after-action review on a building incident or near miss.</td>
+<td><code>process-optimization</code></td>
+</tr>
+<tr>
+<td><a href="plugin-tour.html#board-update">board-update</a></td>
+<td><code>/board-update</code> command</td>
+<td>Write a three-tier update for a condo board — Needs Board Decision,
+Work in Progress, Completed Since Last Meeting — with neutral decision
+briefs.</td>
+<td><code>status-report</code></td>
+</tr>
+<tr>
+<td><a href="plugin-tour.html#building-sop">building-sop</a></td>
+<td><code>/building-sop</code> command</td>
+<td>Write a building procedure (shutoffs, leak response, equipment
+lockouts) or a policy (spending approvals, who decides what) for a condo
+association.</td>
+<td><code>runbook</code>, <code>process-doc</code></td>
+</tr>
+<tr>
+<td><a href="plugin-tour.html#capex-reserve">capex-reserve</a></td>
+<td><code>/capex-reserve</code> command</td>
+<td>Track reserve components against planned and actual capital
+spending, show variance in board-ready form, and explain it to owners in
+plain language.</td>
+<td>new</td>
+</tr>
+<tr>
+<td><a href="plugin-tour.html#change-order">change-order</a></td>
+<td><code>/change-order</code> command</td>
+<td>Analyze a scope or price change on building work — cost, schedule,
+resident impact, required notices, approval routing, and stop-work
+conditions.</td>
+<td><code>change-request</code>, <code>risk-assessment</code></td>
+</tr>
+<tr>
+<td><a href="plugin-tour.html#closeout-audit">closeout-audit</a></td>
+<td><code>/closeout-audit</code> command</td>
+<td>Audit a building's construction closeout package against what should
+exist — commissioning, balancing, O&amp;M manuals, warranties, record
+drawings, training — and check the specs themselves for defects.</td>
+<td>new</td>
+</tr>
+<tr>
+<td><a
+href="plugin-tour.html#compliance-tracking">compliance-tracking</a></td>
+<td><code>/compliance-tracking</code> command</td>
+<td>Build and maintain a building compliance calendar — inspections,
+certifications, tests, warranty clocks, vendor insurance expiries, and
+energy-law coverage checks.</td>
+<td><code>compliance-tracking</code></td>
+</tr>
+<tr>
+<td><a
+href="plugin-tour.html#field-investigation">field-investigation</a></td>
+<td><code>/field-investigation</code> command</td>
+<td>Build an evidence dossier for a recurring technical complaint —
+symptoms, ranked hypotheses, what has been ruled out, a logging and test
+plan, and when to bring in an independent engineer.</td>
+<td>new</td>
+</tr>
+<tr>
+<td><a href="plugin-tour.html#maintenance-plan">maintenance-plan</a></td>
+<td><code>/maintenance-plan</code> command</td>
+<td>Plan preventive maintenance against the building's real asset load —
+required hours versus contracted vendor hours, assets no contract
+covers, and a no-backlog PM calendar.</td>
+<td><code>capacity-plan</code></td>
+</tr>
+<tr>
+<td><a href="plugin-tour.html#morning-triage">morning-triage</a></td>
+<td><code>/morning-triage</code> command</td>
+<td>Turn the morning's email, texts and meeting notes into a ledger of
+open loops with drafted replies.</td>
+<td>new</td>
+</tr>
+<tr>
+<td><a href="plugin-tour.html#resident-notice">resident-notice</a></td>
+<td><code>/resident-notice</code> command</td>
+<td>Draft resident notices — water shutoffs, filter changes, window
+washing, inspections, elevator outages — in email, chat and posted-sign
+formats.</td>
+<td>new</td>
+</tr>
+<tr>
+<td><a href="plugin-tour.html#vendor-review">vendor-review</a></td>
+<td><code>/vendor-review</code> command</td>
+<td>Evaluate maintenance vendors and bids for a condo association —
+scope leveling, labor-hours sanity test, insurance and license gate, and
+a neutral side-by-side for the board.</td>
+<td><code>vendor-review</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="after-action">after-action</h2>
+
+<p>Run an after-action review on a building incident or near miss.
+Trigger with "after-action", "what went wrong", "root cause",
+"post-mortem", "why did this happen again", or when the user describes a
+leak, outage or failure they want to stop recurring.</p>
+<h2 id="board-update">board-update</h2>
+
+<p>Write a three-tier update for a condo board — Needs Board Decision,
+Work in Progress, Completed Since Last Meeting — with neutral decision
+briefs. Use when preparing a board packet, a management-company
+check-in, or a plain-language owners newsletter.</p>
+<p>Usage:
+<code>/board-update [board | management | owners] [period or meeting date]</code></p>
+<h2 id="building-sop">building-sop</h2>
+
+<p>Write a building procedure (shutoffs, leak response, equipment
+lockouts) or a policy (spending approvals, who decides what) for a condo
+association. Use when a field task lives in one person's head, when a
+vendor or new staff member needs exact steps, or when it is unclear who
+may approve what.</p>
+<p>Usage:
+<code>/building-sop &lt;procedure | policy&gt; &lt;name&gt;</code></p>
+<h2 id="capex-reserve">capex-reserve</h2>
+
+<p>Track reserve components against planned and actual capital spending,
+show variance in board-ready form, and explain it to owners in plain
+language. Use when preparing for a reserve study update, when an
+unplanned repair hits, when the board asks how a project affects
+reserves, or when owners ask why assessments change.</p>
+<p>Usage:
+<code>/capex-reserve [board | owners] [component or year]</code></p>
+<h2 id="change-order">change-order</h2>
+
+<p>Analyze a scope or price change on building work — cost, schedule,
+resident impact, required notices, approval routing, and stop-work
+conditions. Use when a contractor proposes a change order, a new quote
+differs from a prior bid, scope grows mid-project, or you need to show
+the board what a change really costs.</p>
+<p>Usage:
+<code>/change-order &lt;change description or quote&gt;</code></p>
+<h2 id="closeout-audit">closeout-audit</h2>
+
+<p>Audit a building's construction closeout package against what should
+exist — commissioning, balancing, O&amp;M manuals, warranties, record
+drawings, training — and check the specs themselves for defects. Use
+when taking over a building, before a warranty expires, when a vendor
+needs a document nobody can find, or when a dispute turns on what the
+specs say.</p>
+<p>Usage:
+<code>/closeout-audit &lt;closeout folder&gt; [--specs &lt;spec folder&gt;] [--expected &lt;expected-documents.csv&gt;]</code></p>
+<h2 id="compliance-tracking">compliance-tracking</h2>
+
+<p>Build and maintain a building compliance calendar — inspections,
+certifications, tests, warranty clocks, vendor insurance expiries, and
+energy-law coverage checks. Use when setting up the year's obligations,
+when a notice arrives, when checking what is overdue, or when testing
+whether a building-performance law applies.</p>
+<p>Usage:
+<code>/compliance-tracking [calendar | gaps | coverage &lt;spaces.csv&gt; &lt;config.json&gt;]</code></p>
+<h2 id="field-investigation">field-investigation</h2>
+
+<p>Build an evidence dossier for a recurring technical complaint —
+symptoms, ranked hypotheses, what has been ruled out, a logging and test
+plan, and when to bring in an independent engineer. Use when a comfort,
+noise, leak or performance complaint keeps coming back after vendor
+visits found "no fault".</p>
+<p>Usage:
+<code>/field-investigation &lt;complaint or incident file&gt;</code></p>
+<h2 id="maintenance-plan">maintenance-plan</h2>
+
+<p>Plan preventive maintenance against the building's real asset load —
+required hours versus contracted vendor hours, assets no contract
+covers, and a no-backlog PM calendar. Use when setting up or renewing PM
+contracts, when quiet items keep dropping off, or when deciding whether
+the contracted hours fit the building.</p>
+<p>Usage:
+<code>/maintenance-plan [--system &lt;trade&gt;] [asset register]</code></p>
+<h2 id="morning-triage">morning-triage</h2>
+
+<p>Turn the morning's email, texts and meeting notes into a ledger of
+open loops with drafted replies. Use when starting the day, after time
+away, when the inbox has piled up, or when you need to know what is
+actually still open versus merely unread.</p>
+<p>Usage:
+<code>/morning-triage [since &lt;date/time&gt;] [--confirm &lt;ledger IDs&gt;]</code></p>
+<h2 id="resident-notice">resident-notice</h2>
+
+<p>Draft resident notices — water shutoffs, filter changes, window
+washing, inspections, elevator outages — in email, chat and posted-sign
+formats. Use when work will affect residents, when unit entry is needed,
+or when a building-wide announcement must be clear and short.</p>
+<p>Usage:
+<code>/resident-notice &lt;event&gt; [date/time] [affected units]</code></p>
+<h2 id="vendor-review">vendor-review</h2>
+
+<p>Evaluate maintenance vendors and bids for a condo association — scope
+leveling, labor-hours sanity test, insurance and license gate, and a
+neutral side-by-side for the board. Use when comparing bids, reviewing a
+renewal, checking whether a proposal's hours can cover the scope, or
+handing a building over from one vendor to another.</p>
+<p>Usage:
+<code>/vendor-review &lt;vendor, bid folder, or 'compare'&gt; [--transition]</code></p>
+
+</main>
+<footer>Facilities Manager, boutique luxury condominium, Pacific Northwest · Apache-2.0 · Example data is fictional.</footer>
+</body></html>

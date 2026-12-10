@@ -1,0 +1,22 @@
+condo-fm-toolkit
+Copyright 2026 David Ta
+
+This product includes material adapted from the "operations" plugin in
+anthropics/knowledge-work-plugins, licensed under the Apache License,
+Version 2.0:
+  https://github.com/anthropics/knowledge-work-plugins/tree/c71b6f3082b1e5ace3d1a9e30ac9205934134c9c/operations
+  pinned commit: c71b6f3082b1 (2026-09-21), plugin version 1.3.0
+
+Adapted elements: the plugin layout, the "~~category" connector convention,
+SKILL.md frontmatter and section order, and the skills vendor-review,
+compliance-tracking, status-report, runbook, process-doc, change-request,
+capacity-plan, risk-assessment and process-optimization. Each adapted
+SKILL.md says so at its top and was modified for condominium facilities
+management. SPEC-MAPPING.md records every change and its reason.
+
+The upstream project shipped no NOTICE file. This project is not affiliated
+with or endorsed by the upstream authors, and the Apache License grants no
+rights to their trademarks.
+
+All fictional names in examples/ (buildings, companies, people) are invented.
+Any resemblance to real entities is coincidental.

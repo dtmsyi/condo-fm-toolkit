@@ -1,0 +1,8 @@
+SECTION 22 34 00 - FUEL-FIRED DOMESTIC WATER HEATERS
+1.1 SUMMARY
+A. Commercial gas water heaters with recirculation per Section 22 11 23.
+1.2 WARRANTY
+A. Tank warranty: 6 years from substantial completion.
+1.3 PERFORMANCE
+A. Storage setpoint 140 F with point-of-use mixing per Section 22 05 23.
+END OF SECTION

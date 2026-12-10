@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 260" font-family="Helvetica, Arial, sans-serif" font-size="13">
+  <!-- Copyright 2026 David Ta. SPDX-License-Identifier: Apache-2.0 -->
+  <title>Vendor review and bid leveling flow</title>
+  <defs>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+  </defs>
+  <rect width="760" height="260" fill="#fff"/>
+  <g fill="#eef2f0" stroke="#2f6f5e">
+    <rect x="15" y="30" width="140" height="44" rx="6"/>
+    <rect x="15" y="90" width="140" height="44" rx="6"/>
+    <rect x="15" y="170" width="140" height="44" rx="6"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="85" y="57">Asset register</text>
+    <text x="85" y="117">Task library</text>
+    <text x="85" y="197">Bids</text>
+  </g>
+  <rect x="195" y="55" width="140" height="56" rx="6" fill="#fff" stroke="#2f6f5e"/>
+  <text x="265" y="80" text-anchor="middle" font-weight="bold">Required hours</text>
+  <text x="265" y="98" text-anchor="middle" fill="#5b6475">per asset type</text>
+  <rect x="195" y="165" width="140" height="56" rx="6" fill="#fff" stroke="#b45309"/>
+  <text x="265" y="190" text-anchor="middle" font-weight="bold">Qualification gate</text>
+  <text x="265" y="208" text-anchor="middle" fill="#5b6475">insurance · W-9 · license</text>
+  <rect x="375" y="110" width="140" height="56" rx="6" fill="#fff" stroke="#2f6f5e"/>
+  <text x="445" y="135" text-anchor="middle" font-weight="bold">Scope leveling</text>
+  <text x="445" y="153" text-anchor="middle" fill="#5b6475">included · excluded · silent</text>
+  <rect x="555" y="40" width="140" height="56" rx="6" fill="#fff" stroke="#2f6f5e"/>
+  <text x="625" y="65" text-anchor="middle" font-weight="bold">Hours test</text>
+  <text x="625" y="83" text-anchor="middle" fill="#5b6475">proposed vs needed</text>
+  <rect x="555" y="170" width="190" height="56" rx="6" fill="#eef2f0" stroke="#2f6f5e" stroke-width="2"/>
+  <text x="650" y="195" text-anchor="middle" font-weight="bold">Neutral board matrix</text>
+  <text x="650" y="213" text-anchor="middle" fill="#5b6475">Edge per criterion · board decides</text>
+  <g stroke="#5b6475" stroke-width="1.5" marker-end="url(#b)" fill="none">
+    <line x1="155" y1="52" x2="193" y2="75"/>
+    <line x1="155" y1="112" x2="193" y2="92"/>
+    <line x1="155" y1="192" x2="193" y2="192"/>
+    <line x1="335" y1="192" x2="373" y2="150"/>
+    <line x1="335" y1="83" x2="553" y2="68"/>
+    <line x1="515" y1="125" x2="553" y2="85"/>
+    <line x1="625" y1="96" x2="640" y2="168"/>
+    <line x1="515" y1="150" x2="553" y2="185"/>
+  </g>
+  <text x="380" y="245" fill="#5b6475" font-size="12">Silent scope lines become drafted questions to bidders, never assumptions.</text>
+</svg>

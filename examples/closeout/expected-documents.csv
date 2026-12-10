@@ -1,0 +1,12 @@
+category,document,required_by,match_terms
+Commissioning,Commissioning (Cx) final report,Spec 01 91 13,commissioning report|cx report
+Balancing,Testing adjusting and balancing (TAB) report,Spec 23 05 93,testing adjusting and balancing|tab report
+O&M,Operation and maintenance manual - mechanical,Spec 01 78 23,operation and maintenance manual mechanical
+O&M,Operation and maintenance manual - plumbing,Spec 01 78 23,operation and maintenance manual plumbing
+Warranty,Roofing manufacturer warranty,Spec 07 54 23,roof warranty|roofing warranty
+Warranty,VRF equipment extended warranty,Spec 23 81 29,vrf warranty|heat pump warranty
+Warranty,Water heater warranty,Spec 22 34 00,water heater warranty
+As-builts,Record drawings - mechanical,Spec 01 78 39,record drawings mechanical
+As-builts,Record drawings - plumbing,Spec 01 78 39,record drawings plumbing
+Training,Owner training sign-in records,Spec 01 79 00,training sign-in|training record
+Attic stock,Attic stock transmittal,Spec 01 78 46,attic stock

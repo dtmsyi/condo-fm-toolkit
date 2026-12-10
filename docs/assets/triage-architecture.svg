@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="Helvetica, Arial, sans-serif" font-size="13">
+  <!-- Copyright 2026 David Ta. SPDX-License-Identifier: Apache-2.0 -->
+  <title>Morning triage architecture</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b6475"/></marker>
+  </defs>
+  <rect width="760" height="300" fill="#fff"/>
+  <g fill="#eef2f0" stroke="#2f6f5e">
+    <rect x="20" y="30" width="150" height="40" rx="6"/>
+    <rect x="20" y="90" width="150" height="40" rx="6"/>
+    <rect x="20" y="150" width="150" height="40" rx="6"/>
+  </g>
+  <g text-anchor="middle" fill="#1d2330">
+    <text x="95" y="55">Email</text>
+    <text x="95" y="115">Texts and chat</text>
+    <text x="95" y="175">Meeting notes</text>
+  </g>
+  <rect x="230" y="70" width="180" height="100" rx="8" fill="#fff" stroke="#2f6f5e" stroke-width="2"/>
+  <text x="320" y="98" text-anchor="middle" font-weight="bold">/morning-triage</text>
+  <text x="320" y="120" text-anchor="middle" fill="#5b6475">read only what is new</text>
+  <text x="320" y="138" text-anchor="middle" fill="#5b6475">classify · match · draft</text>
+  <text x="320" y="156" text-anchor="middle" fill="#5b6475">after the watermark</text>
+  <g stroke="#5b6475" stroke-width="1.5" marker-end="url(#a)">
+    <line x1="170" y1="50" x2="228" y2="95"/>
+    <line x1="170" y1="110" x2="228" y2="118"/>
+    <line x1="170" y1="170" x2="228" y2="145"/>
+  </g>
+  <rect x="470" y="30" width="220" height="70" rx="8" fill="#eef2f0" stroke="#2f6f5e"/>
+  <text x="580" y="58" text-anchor="middle" font-weight="bold">Open-loops ledger</text>
+  <text x="580" y="80" text-anchor="middle" fill="#5b6475">one row per loop · owner · next step</text>
+  <rect x="470" y="140" width="220" height="70" rx="8" fill="#eef2f0" stroke="#2f6f5e"/>
+  <text x="580" y="168" text-anchor="middle" font-weight="bold">Drafts</text>
+  <text x="580" y="190" text-anchor="middle" fill="#5b6475">replies · notices · board notes</text>
+  <g stroke="#5b6475" stroke-width="1.5" marker-end="url(#a)">
+    <line x1="410" y1="100" x2="468" y2="70"/>
+    <line x1="410" y1="140" x2="468" y2="170"/>
+  </g>
+  <rect x="470" y="235" width="220" height="45" rx="8" fill="#fff" stroke="#b45309" stroke-width="2"/>
+  <text x="580" y="262" text-anchor="middle" font-weight="bold" fill="#b45309">Person reviews and sends</text>
+  <line x1="580" y1="210" x2="580" y2="233" stroke="#5b6475" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="230" y="215" width="180" height="65" rx="8" fill="#fff" stroke="#b45309" stroke-dasharray="5 3"/>
+  <text x="320" y="240" text-anchor="middle" font-weight="bold" fill="#b45309">never-send hook</text>
+  <text x="320" y="260" text-anchor="middle" fill="#5b6475">blocks send · post · reply</text>
+  <text x="320" y="274" text-anchor="middle" fill="#5b6475">forward · share · invite</text>
+  <path d="M690,65 C740,65 740,20 640,20 L330,20 L330,66" fill="none" stroke="#2f6f5e" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#a)"/>
+  <text x="520" y="15" text-anchor="middle" fill="#2f6f5e" font-size="12">watermark advances only when you confirm</text>
+</svg>

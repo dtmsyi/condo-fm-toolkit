@@ -1,0 +1,4 @@
+vendor,annual_price,proposed_hours,included_asset_types,exclusions,coi_on_file,license_checked
+Fallowmere Climate Systems (renewal),24000,120,vrf-outdoor-unit;vrf-branch-controller;fan-coil;erv;roof-exhaust-fan,Garage exhaust fans; after-hours rates,yes,yes
+Kestrelwood Mechanical,27500,170,vrf-outdoor-unit;vrf-branch-controller;fan-coil;erv;garage-exhaust-fan;roof-exhaust-fan,After-hours rates,yes,yes
+Vellumoak Building Services,19800,95,vrf-outdoor-unit;fan-coil;erv,Exhaust fans; branch controllers; coil cleaning,no,no

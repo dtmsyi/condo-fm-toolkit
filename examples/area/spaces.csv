@@ -1,0 +1,13 @@
+level,space,use,area_sqft
+P2,Parking,parking,5200
+P1,Parking and mechanical,parking,3300
+P1,Mechanical room,mechanical,600
+1,Lobby and amenity room,common,2100
+1,Trash and bike rooms,common,700
+2,Units 2A-2B and corridor,residential,2650
+3,Units 3A-3B and corridor,residential,2650
+4,Units 4A-4B and corridor,residential,2650
+5,Units 5A-5B and corridor,residential,2650
+6,Units 6A-6B and corridor,residential,2650
+7,Units 7A-7B and corridor,residential,2650
+Roof,Mechanical penthouse,mechanical,250

@@ -1,0 +1,160 @@
+{
+  "_comment": "Heading skeleton of anthropics/knowledge-work-plugins operations/ at the pinned commit (headings only), and which upstream skill(s) each of our skills adapts.",
+  "upstream": "https://github.com/anthropics/knowledge-work-plugins/tree/c71b6f3082b1e5ace3d1a9e30ac9205934134c9c/operations",
+  "sha": "c71b6f3082b1e5ace3d1a9e30ac9205934134c9c",
+  "skills": {
+    "capacity-plan": {
+      "kind": "command",
+      "h1": [
+        "/capacity-plan"
+      ],
+      "h2": [
+        "Usage",
+        "What I Need From You",
+        "Planning Dimensions",
+        "Utilization Targets",
+        "Common Pitfalls",
+        "Output",
+        "If Connectors Available",
+        "Tips"
+      ],
+      "lines": 113
+    },
+    "change-request": {
+      "kind": "command",
+      "h1": [
+        "/change-request"
+      ],
+      "h2": [
+        "Usage",
+        "Change Management Framework",
+        "Communication Principles",
+        "Output",
+        "If Connectors Available",
+        "Tips"
+      ],
+      "lines": 121
+    },
+    "compliance-tracking": {
+      "kind": "knowledge",
+      "h1": [
+        "Compliance Tracking"
+      ],
+      "h2": [
+        "Common Frameworks",
+        "Compliance Tracking Components",
+        "Output"
+      ],
+      "lines": 44
+    },
+    "process-doc": {
+      "kind": "command",
+      "h1": [
+        "/process-doc"
+      ],
+      "h2": [
+        "Usage",
+        "How It Works",
+        "Output",
+        "If Connectors Available",
+        "Tips"
+      ],
+      "lines": 82
+    },
+    "process-optimization": {
+      "kind": "knowledge",
+      "h1": [
+        "Process Optimization"
+      ],
+      "h2": [
+        "Analysis Framework",
+        "Output"
+      ],
+      "lines": 39
+    },
+    "risk-assessment": {
+      "kind": "knowledge",
+      "h1": [
+        "Risk Assessment"
+      ],
+      "h2": [
+        "Risk Assessment Matrix",
+        "Risk Categories",
+        "Risk Register Format",
+        "Output"
+      ],
+      "lines": 40
+    },
+    "runbook": {
+      "kind": "command",
+      "h1": [
+        "/runbook"
+      ],
+      "h2": [
+        "Usage",
+        "Output",
+        "If Connectors Available",
+        "Tips"
+      ],
+      "lines": 87
+    },
+    "status-report": {
+      "kind": "command",
+      "h1": [
+        "/status-report"
+      ],
+      "h2": [
+        "Usage",
+        "Output",
+        "If Connectors Available",
+        "Tips"
+      ],
+      "lines": 77
+    },
+    "vendor-review": {
+      "kind": "command",
+      "h1": [
+        "/vendor-review"
+      ],
+      "h2": [
+        "Usage",
+        "What I Need From You",
+        "Evaluation Framework",
+        "Output",
+        "If Connectors Available",
+        "Tips"
+      ],
+      "lines": 104
+    }
+  },
+  "mapping": {
+    "vendor-review": [
+      "vendor-review"
+    ],
+    "compliance-tracking": [
+      "compliance-tracking"
+    ],
+    "board-update": [
+      "status-report"
+    ],
+    "building-sop": [
+      "runbook",
+      "process-doc"
+    ],
+    "change-order": [
+      "change-request",
+      "risk-assessment"
+    ],
+    "maintenance-plan": [
+      "capacity-plan"
+    ],
+    "after-action": [
+      "process-optimization"
+    ],
+    "morning-triage": null,
+    "closeout-audit": null,
+    "field-investigation": null,
+    "capex-reserve": null,
+    "resident-notice": null
+  }
+}

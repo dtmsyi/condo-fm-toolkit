@@ -5,7 +5,7 @@
 
 ## Problem
 
-A part-time facilities role sits on several inboxes, text threads, vendor
+A single facilities role sits on several inboxes, text threads, vendor
 portals and meeting notes. Two things went wrong in that setting: "read" was
 mistaken for "handled", and recurring reports took hours of copying between
 systems. AI tools could help with both, but an assistant that can send a

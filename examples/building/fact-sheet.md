@@ -6,7 +6,7 @@
 - **Governance:** a three-member board (president Imelda Okonkwo-Hart, treasurer
   Tobias Lindqvist-Reyes, secretary Odette Nakashima-Bly). Day-to-day accounting and
   owner records sit with **Thistlecove Association Services** (manager: Casimir Fenwick-Doyle).
-- **Facilities Manager:** part-time staff role reporting to the management company;
+- **Facilities Manager:** staff role reporting to the management company;
   coordinates vendors, keeps the maintenance and compliance calendars, and prepares
   board materials. The FM informs; the board decides.
 - **Spending authority (fictional policy):** FM up to $1,500 per item for routine

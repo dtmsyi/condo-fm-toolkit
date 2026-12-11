@@ -63,7 +63,7 @@ Then, for example: `/condo-fm-toolkit:vendor-review compare examples/bids/` or
 To install from the marketplace manifest in this repo:
 
 ```
-/plugin marketplace add <owner>/condo-fm-toolkit
+/plugin marketplace add dtmsyi/condo-fm-toolkit
 /plugin install condo-fm-toolkit@condo-fm-toolkit
 ```
 
